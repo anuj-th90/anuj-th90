@@ -48,7 +48,7 @@ Sharpening DSA fundamentals and deepening ML/LLM knowledge on the path to AI eng
   <a href="https://github.com/anuj-th90" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://YOUR_PORTFOLIO_URL" target="_blank">
+  <a href="https://myweb-two-roan.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
