@@ -27,11 +27,11 @@ AI-powered recipe recommendations based on what's in your pantry.
 - Three-service architecture: Next.js 14 frontend (Vercel) + stateless Flask ML backend (Render) + Supabase (data/auth)
 
 ## 🛠️ Tech Stack
-**Frontend:** React, Next.js, Vite, Jetpack Compose
-**Backend:** Node.js, Express, FastAPI, Flask, ASP.NET Core, Rust (Tauri)
-**Database:** MySQL, PostgreSQL, SQLite, Supabase
-**AI/ML:** OpenAI API, Groq (LLaMA 3.3), Ollama, LightGBM, scikit-learn, PyTorch, TensorFlow
-**Other:** Redis, Celery, JWT, Socket.io, WebSockets
+**Frontend:** React, Next.js, Vite, Jetpack Compose<br>
+**Backend:** Node.js, Express, FastAPI, Flask, ASP.NET Core, Rust (Tauri)<br>
+**Database:** MySQL, PostgreSQL, SQLite, Supabase<br>
+**AI/ML:** OpenAI API, Groq (LLaMA 3.3), Ollama, LightGBM, scikit-learn, PyTorch, TensorFlow<br>
+**Other:** Redis, Celery, JWT, Socket.io, WebSockets<br>
 
 ## 📈 Currently
 Sharpening DSA fundamentals and deepening ML/LLM knowledge on the path to AI engineering.
